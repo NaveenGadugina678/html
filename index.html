@@ -101,6 +101,18 @@
       margin-bottom:2px;
     }
     </style>
+    
+    <script>
+    function changeColor(ele) {
+      if (ele.dataset.click == "false") {
+        ele.style.color = ele.dataset.color;
+        ele.dataset.click = "true";
+      }else {
+        ele.style.color = "#394032";
+        ele.dataset.click = "false";
+      }
+    }
+    </script>
 
   </head>
   <title> Naveen Gadugina : Personal page </title>
@@ -124,7 +136,7 @@
       <li><a href="./pages/photography.html"><strong>Photography</strong></a></li>
     </ul>
 
-    <h3> I think you can guess me by these 8 images provided &#9829;</h3>
+    <h3> I think you can guess me by these 8 images provided <span data-color="tomato" data-click="false" onclick="changeColor(this)">&#9829;</span></h3>
 
     <div class="footer-images">
       <div class="footer-image-group">
