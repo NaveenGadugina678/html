@@ -105,7 +105,22 @@
       gap:2px;
       margin-bottom:2px;
     }
-     
+    details {
+      border: 2px solid #1E2019;
+      border-radius: 5px;
+      padding: 8px 16px;
+      margin-bottom: 8px;
+      color:#1E2019;
+    }
+
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    details[open] {
+      background-color: #DCE8D5;
+    }
     </style>
     
     <script>
@@ -159,6 +174,25 @@
         <p contenteditable="true" style="color:#1E2019;font-size:20px;text-align:center;"> <b>Describe me in one word :p</b> </p>
       </div>
     </div>
+
+    <div class="questions" style="text-align:left;"> 
+      <h3 style="color:#1E2019;"> Questions For Me:</h3>
+      <details>
+        <summary>What are you curently learning?</summary>
+        <p>Trying to learning what ever interests me, specifically I am trying to invole myself more into ML and Math.</p>
+      </details>
+
+      <details>
+        <summary>What you want to be?</summary>
+        <p>A traveller I guess.</p>
+      </details>
+
+      <details>
+        <summary>Goal?</summary>
+        <p>I want to feel how it feels to be famous, more or less to be known to everyone. Is this considered as a goal? I don't know but one day I'll know that was this a <mark style="background-color:#CFEE9E;">goal</mark> or dream of a 20s boy.</p>
+      </details>
+
+    </div><br>
 
     <hr style="border:1px dashed #1E2019;">
 
