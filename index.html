@@ -127,6 +127,28 @@
     details[open] {
       background-color: #DCE8D5;
     }
+    
+    .games {
+      display:flex;
+      flex-direction:column;
+      text-align:left;
+    }
+    .games img {
+      width:50%;
+    }
+    .games h3 {
+      color:#1E2019;
+    }
+    .games a {
+      background-color:#1E2019;
+      color:#CFEE9E;
+      padding:8px;
+      width:47.5%;
+      text-align:center;
+      text-decoration:none;
+      font-size:20px;
+      border-top:1px solid #CFEE9E;
+    }
     @media(max-width:600px) {
       h1 {
         font-size: 30px;
@@ -136,6 +158,13 @@
       }
       .header-text {
         margin-top:0;
+      }
+      .games img{
+        width:100%;
+      }
+      .games a {
+        width:100%;
+        box-sizing: border-box;
       }
     }
     </style>
@@ -211,6 +240,12 @@
       </details>
 
     </div><br>
+
+    <div class="games">
+      <h3><strong> ~~ GAMES ~~ </strong></h3>
+      <img src="images/games/space-invaders.jpg" alt="space-invaders">
+      <a href="https://naveengadugina678.github.io/Space-Invaders/"> play </a>
+    </div>
 
     <hr style="border:1px dashed #1E2019;">
 
