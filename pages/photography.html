@@ -134,6 +134,7 @@
         margin-top:0;
       }
       .photo-holder img.active {
+        transform:none;
       }
     }
     .photo-holder img.active {
@@ -141,7 +142,8 @@
       top: 50%;
       left: 50%;
       z-index: 9999;
-      transform: translate(-50%, -50%) scale(1.10);
+      object-fit: contain;
+      transform: translate(-50%, -50%) scale(1);
       opacity: 1;
     } 
     </style>
