@@ -203,10 +203,10 @@
     </div><br>
     <ul>
       <li><a href="./pages/projects.html"><strong>Projects</strong></a></li>
-      <li><a href="./pages/photography.html"><strong>Photography</strong></a></li>
+      <li><a href="./pages/photography.html" id="gallery"><strong>Photography</strong></a></li>
       <li><a href="./pages/notes.html"><strong>Notes</strong></a></li>
     </ul>
-
+    <script>if (window.innerWidth <= 650) {document.getElementById("gallery").innerHTML = "<strong>Gallery</strong>";} </script>
     <h3> I think you can guess me by these 8 images provided <span data-color="tomato" data-click="false" onclick="changeColor(this)">&#9829;</span></h3>
 
     <div class="footer-images">

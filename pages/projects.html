@@ -149,10 +149,11 @@
     </div><br>
     <ul>
       <li><a href="../pages/projects.html" style="background-color:#1E2019;color:#CFEE9E;"><strong>Projects</strong></a></li>
-      <li><a href="../pages/photography.html"><strong>Photography</strong></a></li>
+      <li><a href="../pages/photography.html" id="gallery"><strong>Photography</strong></a></li>
       <li><a href="../pages/notes.html"><strong>Notes</strong></a></li>
     </ul><br>
 
+    <script>if (window.innerWidth <= 650) {document.getElementById("gallery").innerHTML = "<strong>Gallery</strong>";} </script>
     <div class="project-page">
       <h4 style="background-color:#1E2019;color:#8DAB7F;text-align:center;padding:5px;"> Monkey Language Interpreter </h4>
       <p>Tree-walking interpreter for the Monkey programming language built from scratch in Go, implementing a custom lexer, Pratt parser, abstract syntax tree (AST), and expression evaluator.</p>

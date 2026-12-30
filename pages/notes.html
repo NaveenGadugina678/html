@@ -144,10 +144,11 @@
     </div><br>
     <ul>
       <li><a href="../pages/projects.html"><strong>Projects</strong></a></li>
-      <li><a href="../pages/photography.html"><strong>Photography</strong></a></li>
+      <li><a href="../pages/photography.html" id="gallery"><strong>Photography</strong></a></li>
       <li><a href="../pages/notes.html" style="background-color:#1E2019;color:#CFEE9E;"><strong>Notes</strong></a></li>
     </ul> <br>
 
+    <script>if (window.innerWidth <= 650) {document.getElementById("gallery").innerHTML = "<strong>Gallery</strong>";} </script>
     <div class="notes-page">
       <a href="../notes/vim.html" style="text-decoration:none;" target="_blank"><h4 style="background-color:#1E2019;color:#CFEE9E;padding:10px;"> Vim keys </h4></a>
       <a href="../notes/face.html" style="text-decoration:none;" target="_blank"><h4 style="background-color:#CFEE9E;color:#1E2019;padding:10px;border:2px solid #1E2019"> Face </h4></a>

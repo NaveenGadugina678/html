@@ -171,10 +171,11 @@
     </div><br>
     <ul>
       <li><a href="../pages/projects.html"><strong>Projects</strong></a></li>
-      <li><a href="../pages/photography.html" style="background-color:#1E2019;color:#CFEE9E;"><strong>Photography</strong></a></li>
+      <li><a href="../pages/photography.html" style="background-color:#1E2019;color:#CFEE9E;" id="gallery"><strong>Photography</strong></a></li>
       <li><a href="../pages/notes.html"><strong>Notes</strong></a></li>
     </ul> <br>
     
+    <script>if (window.innerWidth <= 650) {document.getElementById("gallery").innerHTML = "<strong>Gallery</strong>";} </script>
     <div class="photos">
       <div class="photo-holder">
         <img src="../images/photos/photo-1.jpg" alt="photo-1" width="50%" height="50%" loading="lazy" onclick="toggleImage(this)">
